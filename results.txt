@@ -1,0 +1,5 @@
+annulus lower coefficient before rounding = 39627/100000
+recurrence coefficients bounded by 130 and 3/10
+integral in (7) exceeds 35
+upper coefficient before o(1) = 9801/17500 < 57/100 < 3/4
+checked scalar margins for delta = 1/32768
